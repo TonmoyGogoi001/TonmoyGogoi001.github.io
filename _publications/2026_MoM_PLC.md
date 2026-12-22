@@ -2,7 +2,7 @@
 title: "Effect of strain rate-machine coupling on Portevin Le-Chatelier bands"
 collection: publications
 category: manuscripts
-permalink: /publication/2026_MoM_PLC.md
+permalink: /publication/2026_MoM_PLC
 date: 2026-07-07
 venue: "Mechanics of Materials"
 paperurl: "https://doi.org/10.1016/j.mechmat.2026.105806"
