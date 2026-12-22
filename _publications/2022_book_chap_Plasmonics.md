@@ -2,7 +2,7 @@
 title: "Theory of Plasmonic Probes"
 collection: publications
 category: books
-permalink: /publication/2022_book_chap_Plasmonics.md
+permalink: /publication/2022_book_chap_Plasmonics
 date: 2022-06-22
 venue: "Recent Advances in Plasmonic Probes"
 paperurl: "https://doi.org/10.1007/978-3-030-99491-4_2"
