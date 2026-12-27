@@ -9,10 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-<!-- After uploading the PDF, move the next line outside this comment:
-[View my full CV (PDF)]({{ base_path }}/files/Tonmoy_Gogoi_CV.pdf)
--->
-
 Research interests
 ======
 Complex systems, biological systems and processes, active matter, collective behaviour, nonlinear dynamics, intermittency, critical phenomena, chaos, cell division, mitotic spindle dynamics and machine learning.
