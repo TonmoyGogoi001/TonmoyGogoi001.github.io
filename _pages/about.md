@@ -14,7 +14,7 @@ I am a PhD student in the Department of Physics, Tezpur University, Assam, India
 <div style="display:flex; flex-wrap:wrap; gap:20px; align-items:flex-start; margin-bottom:30px;">
   <img src="/images/feather.png" alt="DESCRIBE THE IMAGE" style="flex:1 1 200px; max-width:260px; height:auto;">
   <p style="flex:2 1 280px; margin:0;">
-    Your 5-6 lines about bird feathers.
+    To be added.
   </p>
 </div>
 
@@ -22,7 +22,7 @@ I am a PhD student in the Department of Physics, Tezpur University, Assam, India
 <div style="display:flex; flex-wrap:wrap; gap:20px; align-items:flex-start; margin-bottom:30px;">
   <img src="/images/spr.png" alt="DESCRIBE THE IMAGE" style="flex:1 1 200px; max-width:260px; height:auto;">
   <p style="flex:2 1 280px; margin:0;">
-    Your 5-6 lines about self-propelled rods.
+    To be added.
   </p>
 </div>
 
@@ -30,6 +30,6 @@ I am a PhD student in the Department of Physics, Tezpur University, Assam, India
 <div style="display:flex; flex-wrap:wrap; gap:20px; align-items:flex-start; margin-bottom:30px;">
   <img src="/images/plc.png" alt="DESCRIBE THE IMAGE" style="flex:1 1 200px; max-width:260px; height:auto;">
   <p style="flex:2 1 280px; margin:0;">
-    Your 5-6 lines about PLC bands.
+    To be added.
   </p>
 </div>
