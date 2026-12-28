@@ -36,8 +36,22 @@
     "layout/archive",
     "layout/sidebar"
 ;
-/* Phones: show sidebar links without tapping "Follow" */
+
+/* Phones and small screens */
 @media screen and (max-width: 924px) {
+
+  /* Menu: wrap onto more lines */
+  .greedy-nav .visible-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    max-width: calc(100% - 90px);
+  }
+  .greedy-nav .visible-links li {
+    display: block;
+  }
+
+  /* Sidebar: show details and links without tapping "Follow" */
   .author__urls-wrapper {
     display: block;
   }
