@@ -36,3 +36,30 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* Phones: show sidebar links without tapping "Follow" */
+@media screen and (max-width: 924px) {
+  .author__urls-wrapper {
+    display: block;
+  }
+  .author__urls-wrapper button {
+    display: none;
+  }
+  .author__urls-wrapper .author__urls {
+    display: block;
+    position: static;
+    margin: 10px 0 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+  .author__urls::before,
+  .author__urls::after {
+    display: none;
+  }
+  .sidebar .author__desktop {
+    display: block;
+  }
+  .sidebar {
+    padding-top: 0 !important;
+  }
+}
